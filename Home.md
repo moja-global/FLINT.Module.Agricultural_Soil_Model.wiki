@@ -12,8 +12,11 @@
 FLINT is a modular tool that supports better land management and helps reduce greenhouse gas (GHG) emissions worldwide and allows multiple models and data required to better understand land management to be brought together in one place. This project is for the implementation of new models to monitor land sector GHG emissions and support sustainable land management. There are already several existing models that have been attached, but many more are required to make the system complete. This project involves specifically implementing the agricultural soils model that is used to estimate non-CO2 GHG emissions from agricultural practices.
 
 ### Features Implemented
-* 
-
+The following events and module were created to simulate the Tier 1: Nitrogen emissions as mentioned in the [IPCC documentation](https://www.ipcc-nggip.iges.or.jp/public/2019rf/pdf/4_Volume4/19R_V4_Ch11_Soils_N2O_CO2.pdf) 
+* Organic and Synthetic fertilizer events
+* Plant and Harvest events
+* Manure Management events
+* Land-use Change module
 
 
 
