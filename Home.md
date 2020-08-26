@@ -13,10 +13,11 @@ FLINT is a modular tool that supports better land management and helps reduce gr
 
 ### Features Implemented
 The following events and module were created to simulate the Tier 1: Nitrogen emissions as mentioned in the [IPCC documentation](https://www.ipcc-nggip.iges.or.jp/public/2019rf/pdf/4_Volume4/19R_V4_Ch11_Soils_N2O_CO2.pdf) 
-* Organic and Synthetic fertilizer events
-* Plant and Harvest events
-* Manure Management events
-* Land-use Change module
+* [Organic and Synthetic fertilizer events](https://github.com/moja-global/GSoC.FLINT.Module.Agricultural_Soil_Model/wiki/Organic-and-Synthetic-fertilizer-events)
+* [Plant and Harvest events](https://github.com/moja-global/GSoC.FLINT.Module.Agricultural_Soil_Model/wiki/Plant-and-Harvest-Events)
+* [Manure Management events](https://github.com/moja-global/GSoC.FLINT.Module.Agricultural_Soil_Model/wiki/Manure-Management-Event)
+* [Land-use Change module](https://github.com/moja-global/GSoC.FLINT.Module.Agricultural_Soil_Model/wiki/Land-use-Change-module)
+* [New Transforms](https://github.com/moja-global/GSoC.FLINT.Module.Agricultural_Soil_Model/wiki/New-Transforms)
 
 
 
