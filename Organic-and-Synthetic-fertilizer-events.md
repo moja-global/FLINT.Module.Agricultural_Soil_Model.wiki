@@ -1,4 +1,4 @@
-## Introduction
+## Introduction - [#3](https://github.com/moja-global/GSoC.FLINT.Module.Agricultural_Soil_Model/pull/3), [#8](https://github.com/moja-global/GSoC.FLINT.Module.Agricultural_Soil_Model/pull/8), [#10](https://github.com/moja-global/GSoC.FLINT.Module.Agricultural_Soil_Model/pull/10), [#12](https://github.com/moja-global/GSoC.FLINT.Module.Agricultural_Soil_Model/pull/12)
 
 Organic and Synthetic fertilizer events are implemented based on [Equation 11.1](https://www.ipcc-nggip.iges.or.jp/public/2019rf/pdf/4_Volume4/19R_V4_Ch11_Soils_N2O_CO2.pdf#%5B%7B%22num%22%3A29%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C68%2C623%2C0%5D) of the IPCC document. 
 
