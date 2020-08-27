@@ -1,4 +1,4 @@
-## Introduction - [#13](https://github.com/moja-global/GSoC.FLINT.Module.Agricultural_Soil_Model/pull/13). [#21](https://github.com/moja-global/GSoC.FLINT.Module.Agricultural_Soil_Model/pull/21)
+## Introduction - [#13](https://github.com/moja-global/GSoC.FLINT.Module.Agricultural_Soil_Model/pull/13), [#21](https://github.com/moja-global/GSoC.FLINT.Module.Agricultural_Soil_Model/pull/21)
 
 Plant and Harvest events are implemented to calculate the N emissions from crop residues. Based on the [Equation 11.6](https://www.ipcc-nggip.iges.or.jp/public/2019rf/pdf/4_Volume4/19R_V4_Ch11_Soils_N2O_CO2.pdf#%5B%7B%22num%22%3A41%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C68%2C529%2C0%5D) of the IPCC document. Plant event plants a plant and then till the occurrence of Harvest event, the plant grows and its yield increases uniformly. Once the Harvest event occurs, the crop residue is transferred to the `debris` pool from the `soil` pool. From the `debris` pool emissions occur to the `atmosphere` pool by exponential decay of the crop residues.
 
