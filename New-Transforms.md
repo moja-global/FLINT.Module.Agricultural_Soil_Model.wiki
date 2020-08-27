@@ -1,4 +1,4 @@
-## CompositeTimeSeriesTransform
+## CompositeTimeSeriesTransform - [#22](https://github.com/moja-global/GSoC.FLINT.Module.Agricultural_Soil_Model/pull/22)
 
 Combined `TimeSeriesTransform` and `CompositeTransform`. If the size of the variables is less than the total steps, then use the last value for time series. The configuration size has been reduced because of this.
 
@@ -30,7 +30,7 @@ Combined `TimeSeriesTransform` and `CompositeTransform`. If the size of the vari
 ```
 This will return a `DynamicObject` with the variable names as keys.
 
-## SpatialTransform
+## SpatialTransform - [#21](https://github.com/moja-global/GSoC.FLINT.Module.Agricultural_Soil_Model/pull/21)
 
 SpatialTransform was implemented to test the spatial examples when test raster data is not available. The SpatialTransform includes a variable `data_property` based on which it returns the data needed to build events. This data is extracted in the `BuildLandUnitModule` and events are created for each land-unit.
 
