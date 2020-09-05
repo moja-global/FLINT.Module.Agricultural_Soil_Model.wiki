@@ -12,7 +12,7 @@
 * [Weekly Standups](https://hub.osc.dial.community/search?q=Weekly%20GSoC%20Standup%20%40sulay15399%20order%3Alatest) posted during GSoC.
 * [Code Repository](https://github.com/moja-global/GSoC.FLINT.Module.Agricultural_Soil_Model)
    * [Pull Requests](https://github.com/moja-global/GSoC.FLINT.Module.Agricultural_Soil_Model/pulls?q=is%3Apr+label%3Agsoc20) made by me.
-   * [Issues](https://github.com/moja-global/GSoC.FLINT.Module.Agricultural_Soil_Model/issuess?q=is%3Aissue+label%3Agsoc20) created by me.
+   * [Issues](https://github.com/moja-global/GSoC.FLINT.Module.Agricultural_Soil_Model/issues?q=is%3Aissue+label%3Agsoc20) created by me.
 
 ## Introduction
 FLINT is a modular tool that supports better land management and helps reduce greenhouse gas (GHG) emissions worldwide and allows multiple models and data required to better understand land management to be brought together in one place. This project is for the implementation of new models to monitor land sector GHG emissions and support sustainable land management. There are already several existing models that have been attached, but many more are required to make the system complete. This project involves specifically implementing the agricultural soils model that is used to estimate non-CO2 GHG emissions from agricultural practices.
